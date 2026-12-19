@@ -1,3 +1,6 @@
+LIVE APPLICATION URL : https://atlasai-frontend-0t60.onrender.com/
+LIVE APPLICATION URL : https://atlasai-backend-4ot7.onrender.com/
+
 
 ```uv --version
 ```
